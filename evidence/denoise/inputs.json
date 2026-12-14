@@ -1,0 +1,31 @@
+{
+  "flags": {
+    "A": [
+      0,
+      0,
+      0
+    ],
+    "B": [
+      1,
+      0,
+      0
+    ],
+    "C": [
+      1,
+      1,
+      0
+    ],
+    "D": [
+      1,
+      1,
+      1
+    ]
+  },
+  "shader_text_sha256": {
+    "A": "b7d2e57fc20151df85ab8887b2e2e2b9f2881e10f2e79c046a3b654f6627cc7a",
+    "B": "137a27e57fb30a22e22d95733a7e619614fbf3f8a4109fa72666c33c79fade2e",
+    "C": "2a2821c0f9662169c29ec7e36b1c922b93e46a3c0b926c3ba7e3f6bce359e311",
+    "D": "a0a95261d5eb5745fac1d9cdd1243084b515f6ab681675d25e547705ef1bdebc"
+  },
+  "source_sha256": "18777fe71242068aee9c8a48a066c3d39961172cb7bbfd1b2940e364108b74c2"
+}

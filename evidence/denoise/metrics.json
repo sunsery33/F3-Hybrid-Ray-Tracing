@@ -1,0 +1,78 @@
+{
+  "results": {
+    "A": {
+      "key": "A",
+      "flags": [
+        0,
+        0,
+        0
+      ],
+      "cut_frame": 268,
+      "observed_motion_frames": 20,
+      "pitch_degrees": 44.79675002367887,
+      "static_rgb_sigma": 4.041163288456765,
+      "edge_10_90_width_px": 5.028145387710069,
+      "warm_specular_red": 144.09505040755042,
+      "first_cut_red": 0.0,
+      "residual_frames": 0,
+      "red_level_frames": 0.0
+    },
+    "B": {
+      "key": "B",
+      "flags": [
+        1,
+        0,
+        0
+      ],
+      "cut_frame": 226,
+      "observed_motion_frames": 20,
+      "pitch_degrees": 44.79675002367887,
+      "static_rgb_sigma": 0.5838621257722224,
+      "edge_10_90_width_px": 5.169317056008017,
+      "warm_specular_red": 139.87971900471902,
+      "first_cut_red": 45.509774436090225,
+      "residual_frames": 28,
+      "red_level_frames": 438.9817967879421
+    },
+    "C": {
+      "key": "C",
+      "flags": [
+        1,
+        1,
+        0
+      ],
+      "cut_frame": 272,
+      "observed_motion_frames": 20,
+      "pitch_degrees": 44.79675002367887,
+      "static_rgb_sigma": 0.173694475177677,
+      "edge_10_90_width_px": 5.689813904894887,
+      "warm_specular_red": 139.71948734448733,
+      "first_cut_red": 45.38345864661654,
+      "residual_frames": 28,
+      "red_level_frames": 437.22282224877574
+    },
+    "D": {
+      "key": "D",
+      "flags": [
+        1,
+        1,
+        1
+      ],
+      "cut_frame": 266,
+      "observed_motion_frames": 20,
+      "pitch_degrees": 44.79675002367887,
+      "static_rgb_sigma": 0.17428643363913907,
+      "edge_10_90_width_px": 5.6654568446192535,
+      "warm_specular_red": 139.4797297297297,
+      "first_cut_red": 38.8390977443609,
+      "residual_frames": 11,
+      "red_level_frames": 156.29101941571594
+    }
+  },
+  "capture": "OpenArena 1280x720. Matched lit and no-specular output at 640x360 every frame.",
+  "static": "Mean across pixel/channel temporal sample SD in fixed floor crop [150:490,210:350], 48 consecutive frames, 8-bit RGB.",
+  "edge": "Mean left/right 10-90% width of the stationary red reflection, averaged across time and middle panel rows. Lower is sharper.",
+  "history": "New specular RGB is zeroed before temporal filtering when Forward.z < -0.008. The control removes specular at composition. Both use identical pixels, light, AO, camera and time. During cutoff their difference isolates old specular. Not an unmodified gameplay sequence.",
+  "duration": "Count through last frame at or above 2.0 mean 8-bit red levels on central projected mirror, requiring 3 settled frames in a 60-frame window.",
+  "static_sd_reduction_A_to_D_pct": 95.68722119848576
+}

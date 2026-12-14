@@ -1,0 +1,47 @@
+{
+  "method": "Single diagnostic panel replay. Four frames override axial depth to 600 units, then normal depth returns. Unmodified cache updates. Full textures read back. Exclude this run from performance data.",
+  "removal": {
+    "first_frame": 170,
+    "frames": 4,
+    "refreshed_red_cells": 108,
+    "cleared_immediately": 108,
+    "fraction": 1.0
+  },
+  "restoration": {
+    "frame": 174,
+    "tracked_cells": 108,
+    "mean_confidence_by_relative_frame": {
+      "0": 0.279785156,
+      "1": 0.355712891,
+      "4": 0.532714844,
+      "9": 0.71875,
+      "19": 0.880859375,
+      "30": 0.93359375
+    }
+  },
+  "offscreen": {
+    "first_held_frame": 409,
+    "later_frame": 449,
+    "tracked_cells": 114,
+    "seconds": 0.3201352999999999,
+    "mean_confidence_first": 0.6747532895263157,
+    "mean_confidence_later": 0.5320209701578947,
+    "measured_ratio": 0.7884673975155858,
+    "expected_ratio": 0.8009947545253491
+  },
+  "expiry": {
+    "last_refresh_frame": 362,
+    "first_empty_frame": 513,
+    "lifetime_seconds": 1.20000005,
+    "seconds_last_valid": 1.1998232000000006,
+    "seconds_first_empty": 1.2076968000000006
+  },
+  "checks": {
+    "increased_after_restoration": true,
+    "cleared_all_refreshed_slots_on_first_contradiction": true,
+    "decreased_while_offscreen": true,
+    "agrees_with_one_second_half_life_to_0_05": true,
+    "expired_at_ttl": true,
+    "confidence_reset_at_expiry": true
+  }
+}

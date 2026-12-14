@@ -1,0 +1,130 @@
+{
+  "game": "openarena",
+  "passed": true,
+  "checks": {
+    "complete": true,
+    "duration_60s": true,
+    "valid_camera": true,
+    "moved_every_10s": true,
+    "hybrid": true,
+    "p95_le_33_3ms": true,
+    "no_fatal_or_compile_failure": true
+  },
+  "timing": {
+    "samples": 7625,
+    "seconds": 61.000241,
+    "fps": 124.99950614949209,
+    "p50_ms": 8.004,
+    "p95_ms": 8.361,
+    "p99_ms": 8.631,
+    "max_ms": 16.93,
+    "slowest_frame": 5888,
+    "over_33_3ms": 0,
+    "over_50ms": 0,
+    "over_100ms": 0
+  },
+  "motion": {
+    "distance": 10502.835037357147,
+    "continuous_distance": 10502.835037357147,
+    "continuous_xy_distance": 10499.453520630375,
+    "max_step": 2.415939982698239,
+    "max_step_frame": 6402,
+    "steps_ge_160": 0,
+    "max_turn_deg": 1.9624682595546503,
+    "pitch_span_deg": 0.4011000334936448,
+    "yaw_span_deg": 8539.56285709172,
+    "windows": [
+      {
+        "start_s": 0,
+        "end_s": 10,
+        "samples": 1250,
+        "max_xy_excursion": 177.07829678986639,
+        "moved": true
+      },
+      {
+        "start_s": 10,
+        "end_s": 20,
+        "samples": 1250,
+        "max_xy_excursion": 141.52617148782048,
+        "moved": true
+      },
+      {
+        "start_s": 20,
+        "end_s": 30,
+        "samples": 1249,
+        "max_xy_excursion": 141.5122272632298,
+        "moved": true
+      },
+      {
+        "start_s": 30,
+        "end_s": 40,
+        "samples": 1251,
+        "max_xy_excursion": 141.48991190187388,
+        "moved": true
+      },
+      {
+        "start_s": 40,
+        "end_s": 50,
+        "samples": 1250,
+        "max_xy_excursion": 141.65633382944804,
+        "moved": true
+      },
+      {
+        "start_s": 50,
+        "end_s": 60,
+        "samples": 1250,
+        "max_xy_excursion": 146.79591892488014,
+        "moved": true
+      }
+    ],
+    "all_windows_moved": true
+  },
+  "mode": {
+    "applied": 7625,
+    "screen_only": 0,
+    "debug": 0,
+    "hybrid_flags": 7625,
+    "pre_hud": 7625,
+    "pre_hud_fraction": 1.0,
+    "observer_available": true,
+    "independent_hybrid_verified": true,
+    "adapter_consistent": true,
+    "observer_missing": 0,
+    "observer_errors": 0
+  },
+  "integrity": {
+    "duplicates": 0,
+    "out_of_order": 0,
+    "malformed": 0,
+    "bad_interval": 0,
+    "bad_camera": 0,
+    "start": 395,
+    "end": 8019,
+    "expected": 7625,
+    "frames": 7625,
+    "missing": 0,
+    "complete": true
+  },
+  "logs": {
+    "scope": "whole session; log lines have no reliable frame IDs",
+    "files": [
+      "qconsole.log",
+      "ReShade.log"
+    ],
+    "gl_invalid_enum": 0,
+    "other_gl_errors": 0,
+    "shader_compile_failures": 0,
+    "fatal": 0,
+    "reshade_error_lines": 0,
+    "other_error_lines": 1,
+    "warning_lines": 2,
+    "both_logs_present": true
+  },
+  "notes": [
+    "Inclusive frame intervals. P50 is the median. P95/P99 use nearest rank. No outlier trimming.",
+    "Distance is the camera path in engine units. Continuous distance excludes steps >=160.",
+    "Movement requires >=1 horizontal unit from the continuous segment start in each of the first six 10 s windows.",
+    "Pre-HUD capture depends on HUD draws and is reported separately. A P95 pass does not rule out stalls.",
+    "Nonfatal diagnostics found. Check the session log counts separately from gameplay and timing."
+  ]
+}

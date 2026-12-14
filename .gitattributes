@@ -1,0 +1,6 @@
+# Preserve exact bytes of historical captures and hashed shader sources.
+* -text
+*.md text eol=lf
+*.png binary
+*.npz binary
+*.fx -text diff

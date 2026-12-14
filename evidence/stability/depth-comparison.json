@@ -1,0 +1,59 @@
+{
+  "cases": {
+    "native": {
+      "invalid_enum": 0,
+      "exit_code": 0
+    },
+    "host": {
+      "invalid_enum": 0,
+      "exit_code": 0
+    },
+    "f3-debug": {
+      "invalid_enum": 3644,
+      "exit_code": 0,
+      "frames": 3647,
+      "driver_errors": 4781,
+      "sample_frame": 3624,
+      "depth_samples": 230400,
+      "valid": 230184,
+      "median_axial_depth": 583.0,
+      "LightNow_rgb_mean": 0.014151822592959636,
+      "GlossNow_rgb_mean": 0.0011057117943548494
+    },
+    "f3-noaddon-debug": {
+      "invalid_enum": 0,
+      "exit_code": 0,
+      "frames": 3650,
+      "driver_errors": 0,
+      "sample_frame": 3624,
+      "depth_samples": 230400,
+      "valid": 0,
+      "median_axial_depth": 0.0,
+      "LightNow_rgb_mean": 0.0,
+      "GlossNow_rgb_mean": 0.0
+    },
+    "f3-candidate-debug": {
+      "invalid_enum": 0,
+      "exit_code": 0,
+      "frames": 3649,
+      "driver_errors": 0,
+      "sample_frame": 3624,
+      "depth_samples": 230400,
+      "valid": 230196,
+      "median_axial_depth": 583.0,
+      "LightNow_rgb_mean": 0.014077962995765523,
+      "GlossNow_rgb_mean": 0.001098656546652179
+    }
+  },
+  "pose": [
+    3536.548,
+    -12296.325,
+    -4293.957,
+    0.9998,
+    0.0192,
+    0.0
+  ],
+  "matched_depth_samples": 230138,
+  "median_relative_depth_error": 0.0007552870083600283,
+  "within_one_percent": 0.9260443733759745
+}
