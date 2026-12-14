@@ -4,6 +4,19 @@
 
 Can a lamp that just left the screen still appear in the reflection on a newly visible floor? F3 reconstructs visible surfaces from the game’s color, depth and camera matrices. Diffuse and glossy rays test screen depth first. Rays that miss can intersect local planes stored in a short-lived, camera-centered world grid.
 
+## Four speakers, 12 minutes
+
+Each speaker has three minutes, including playback. The [timed outline](presentation/Outline.md) and [20 practice questions](presentation/Questions-and-Answers.md) are in Chinese. The classroom presentation uses offline video and stills. The two clips below are planned recordings.
+
+| Time | Speaker and study guide | What to show |
+|---|---|---|
+| 0:00–3:00 | [A · Bringing Ray Tracing to Classic Games](docs/01-Geometry.md) | Open with a 40-second comparison, then explain what screen-space reflections miss. |
+| 3:00–6:00 | [B · Hybrid Ray Tracing and Surface Cache](docs/02-Hybrid.md) | Compare entering a voxel with hitting the surface inside it. Check the reflected lamp against its reference outline. |
+| 6:00–9:00 | [C · Denoising and Visual Enhancement](docs/03-Denoising.md) | Explain flicker, motion trails and the difference between reflections on metal and dirt. |
+| 9:00–12:00 | [D · Real-world Demonstration and Evaluation](docs/04-Evaluation.md) | Play 70 seconds of footage from both games, then discuss image quality, performance and limitations. |
+
+## Lamp experiment
+
 ![V3.1 voxel lookup, V3.2 plane intersection and screen-only control](evidence/panel/comparison.png)
 
 In this controlled OpenArena replay, the early off-screen reflection overlaps the geometric reference with an IoU of 0.224 for V3.1 and 0.844 for V3.2. The screen-only control has no detections at the two-level threshold. The reference measures geometric placement in this room. It does not establish general photometric accuracy.
